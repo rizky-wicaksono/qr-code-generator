@@ -6,6 +6,17 @@ Live at **[rizky-wicaksono.github.io/qr-code-generator](https://rizky-wicaksono.
 
 Built by [Rizky Wicaksono](https://rizky-wicaksono.github.io) as part of a public experiment in *public relations engineering*.
 
+Part of the **[PR Engineer Toolkit](https://github.com/rizky-wicaksono/pr-engineer-tools)**: small, free tools for the repetitive parts of public relations work.
+
+![Qr Code Generator screenshot](docs/screenshot.png)
+
+## The PR problem it solves
+
+QR codes end up on event backdrops, press kits, invitations and business cards. Most free generators online make a *dynamic* code: it points to their redirect link, not yours. Months later the redirect expires or asks for a subscription, and the code on everything you already printed stops working.
+
+This tool makes a plain, static QR code that opens your link directly, so it works for as long as your link does. Optional UTM tags let you see in analytics which printed item people scanned.
+
+
 ---
 
 ## What it does
@@ -36,6 +47,10 @@ licenses/      Manrope (OFL) and qrcodegen (MIT) licenses
 
 `qrcodegen.js` is [nayuki/QR-Code-generator](https://github.com/nayuki/QR-Code-generator) `typescript-javascript/qrcodegen.ts` at commit `9a217d4`, compiled with `tsc --target es2017` and otherwise unmodified.
 
-The folder is copied as-is into the site by `_src/build.py` (see `STATIC` in `_src/data.py`), so it is served at `/qr-code-generator/`. To try it locally, run a web server from the repository root, for example `python3 -m http.server`, and open `http://localhost:8000/qr-code-generator/`.
+This repository is served as-is by GitHub Pages at `rizky-wicaksono.github.io/qr-code-generator/`. There is no build step. To try it locally, run `python3 -m http.server` in this folder and open `http://localhost:8000/`.
 
 More tools: **[rizky-wicaksono.github.io/tools](https://rizky-wicaksono.github.io/tools/)**
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). Third-party fonts and libraries keep their own licenses, listed in `licenses/`.
