@@ -1,4 +1,6 @@
-# QR Code Generator
+# Scano (QR Code Generator)
+
+Scano is the new name of QR Code Generator: the tool names now end in "o", after Wicaksono. The address stays the same.
 
 **Make a QR code for a link or text, with your colours, error correction and an optional logo, and download PNG or SVG for print. Free, no sign-up, no watermark, no expiry, and nothing leaves your computer.**
 
