@@ -10,6 +10,8 @@ Built by [Rizky Wicaksono](https://rizky-wicaksono.github.io) as part of a publi
 
 Part of the **[PR Engineer Toolkit](https://github.com/rizky-wicaksono/pr-engineer-tools)**: small, free tools for the repetitive parts of public relations work.
 
+<img src="docs/demo.gif" alt="Scano demo: paste a link, get a QR code, download PNG or SVG" width="480">
+
 ![Qr Code Generator screenshot](docs/screenshot.png)
 
 ## The PR problem it solves
